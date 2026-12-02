@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [0.2.2] - 2026-12-02
+
+### Changed (0.2.2)
+
+#### **Installation** (changing; 0.2.2)
+
+- **Why `pip install -e` was urged:** a neighbouring clone is not importable merely because it sits beside the others and contains `__init__.py`. A normal copy into `site-packages` was, at that time, also failing to resolve modules (the note named `filewise.general`). Editable mode linked the live trees, so later edits were what the other packages imported.
+- **What the renewed layout does not fix:** moving introspection into **paramlib** and breaking the **pygenutils**–**filewise** cycle makes a normal `pip install` of the checkout import successfully. An uninstalled sibling is still invisible to Python, and a non-editable install still freezes the source until the next install. Editable mode was the live link. It was never a substitute for a sound layout, and the sound layout does not by itself keep later edits visible.
+- **`recipe/post-link.sh`:** the script is executable.
+- **Version:** release **0.2.2** recorded in **`pyproject.toml`**, **`climarraykit/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
 ## [0.2.1] - 2026-04-02
 
 ### Fixed (0.2.1)
