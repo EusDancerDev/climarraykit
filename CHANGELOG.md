@@ -15,6 +15,11 @@ All notable changes to this project will be documented in this file.
 - **`recipe/post-link.sh`:** the script is executable.
 - **Version:** release **0.2.2** recorded in **`pyproject.toml`**, **`climarraykit/__init__.py`**, and **`recipe/meta.yaml`**.
 
+#### **Conda build 1** (changing; 0.2.2)
+
+- **`recipe/meta.yaml`:** build number **1**. **`filewise`**, **`pygenutils`**, and **`paramlib`** are conda run dependencies. **`pip`** is no longer a run dependency.
+- **`recipe/post-link.sh`:** removed.
+
 ---
 
 ## [0.2.1] - 2026-04-02
